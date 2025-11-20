@@ -1,0 +1,39 @@
+.popup {
+    display: flex;
+    flex-direction: column;
+    background: white;
+    width: 30svw;
+    height: 25svh;
+    border-radius: 5px;
+    padding: 10px;
+    box-shadow: 0 0 5px black;
+    overflow: hidden;
+}
+
+.title {
+    font-size: 26px;
+    font-weight: bold;
+    color: black;
+    margin: 10px 0;
+}
+
+.description {
+    font-size: 18px;
+    margin: 15px 0;
+}
+
+.confirm {
+    font-size: 16px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+.management {
+    display: flex;
+    justify-content: end;
+    margin: 25px 15px 0 0;
+}
+
+.management * {
+    margin: 0 5px;
+}

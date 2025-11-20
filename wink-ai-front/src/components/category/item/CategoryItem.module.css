@@ -1,0 +1,51 @@
+.item {
+    display: flex;
+    flex-direction: column;
+}
+
+.main {
+    display: flex;
+    align-items: center;
+    border-radius: 5px;
+    padding: 4px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.main:hover {
+    background: lightgray;
+    transition: .3s;
+}
+
+.text {
+    font-size: 18px;
+    width: 70%;
+    text-wrap: wrap;
+    margin: 0 5px 0 0;
+    overflow-wrap: break-word;
+}
+
+.buttons {
+    display: flex;
+    flex-direction: column;
+}
+
+.buttons * {
+    margin: 4px;
+}
+
+.eye {
+    width: 24px;
+    height: 24px;
+    margin: 5px;
+}
+
+.hint {
+    display: flex;
+    flex-direction: column;
+    margin: 5px 0;
+}
+
+.hint span {
+    font-size: 18px;
+}

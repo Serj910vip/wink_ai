@@ -1,0 +1,29 @@
+.button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    user-select: none;
+    font-size: 18px;
+    padding: 5px 10px;
+    border-radius: 4px;
+    background: var(--button-color, cornflowerblue);
+    color: var(--button-text-color, white);
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.button img {
+    width: var(--image-size, 30px);
+    margin: 0 2px;
+}
+
+.button:hover {
+    background: var(--button-color-hover, #3775ee);
+    transition: .3s;
+}
+
+.button:active {
+    box-shadow: 0 0 7px gray;
+    transition: .2s;
+}

@@ -1,0 +1,44 @@
+.menu {
+}
+
+.title {
+    font-size: 28px;
+    font-weight: bold;
+    text-align: center;
+    color: cornflowerblue;
+    padding: 15px 0;
+    box-sizing: content-box;
+    user-select: none;
+}
+
+.options {
+    margin: 0 30px;
+}
+
+.option {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 10px;
+    transition: 0.2s;
+    user-select: none;
+}
+
+.option img {
+    width: 20px;
+    margin: 5px;
+}
+
+.option:hover {
+    background: cornflowerblue;
+    color: white;
+    transition: 0.2s;
+}
+
+.option:active {
+    scale: 1.05;
+    transition: 0.2s;
+}

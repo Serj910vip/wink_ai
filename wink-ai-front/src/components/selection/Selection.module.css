@@ -1,0 +1,8 @@
+.select {
+    font-size: 18px;
+    padding: 7px;
+}
+
+.select:focus {
+    outline: none;
+}

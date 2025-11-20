@@ -1,0 +1,15 @@
+services:
+  wink-ai-backend:
+    build: ./backend
+    environment:
+      - DEVICE=cpu
+      - MODEL_NAME=cointegrated/rubert-tiny2
+    ports:
+      - '8000:8000'
+
+  wink-ai-frontend:
+    build: ./wink-ai-front/
+    ports:
+      - '3000:3000'
+    depends_on:
+      - wink-ai-backend

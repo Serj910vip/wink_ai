@@ -1,0 +1,58 @@
+.card {
+    display: flex;
+    flex-direction: column;
+    width: 16svw;
+    height: 37svh;
+    padding: 10px;
+    border: 1px gray solid;
+    border-radius: 5px;
+    background: white;
+}
+
+.title {
+    height: 20%;
+    font-size: 22px;
+    font-weight: bold;
+    text-overflow: ellipsis;
+    overflow: hidden;
+}
+
+.description {
+    height: 40%;
+    font-size: 18px;
+    text-overflow: ellipsis;
+    overflow: hidden;
+}
+
+.controller {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.status {
+}
+
+.management {
+}
+
+.management_change {
+    width: 24px;
+    margin: 0 15px;
+    cursor: pointer;
+}
+
+.management_delete {
+    width: 24px;
+    margin: 0 5px;
+    cursor: pointer;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+}
+
+.info span {
+    margin: 15px 0;
+}

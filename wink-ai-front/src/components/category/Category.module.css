@@ -1,0 +1,18 @@
+.category {
+    display: flex;
+    flex-direction: column;
+    border: 1px gray solid;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0;
+}
+
+.headerName {
+    font-weight: bold;
+    font-size: 22px;
+}

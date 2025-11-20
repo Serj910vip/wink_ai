@@ -1,0 +1,39 @@
+.popup {
+    display: flex;
+    flex-direction: column;
+    background: white;
+    width: 35svw;
+    height: 42svh;
+    border-radius: 5px;
+    padding: 10px;
+    box-shadow: 0 0 5px black;
+    overflow: hidden;
+}
+
+.title {
+    font-size: 22px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.description {
+    font-size: 18px;
+    margin: 10px 0 20px 0;
+}
+
+.projectName, .projectDescription, .projectStatus {
+    display: flex;
+    flex-direction: column;
+    margin: 0 0 15px 0;
+    font-weight: bold;
+}
+
+.projectName {
+}
+
+.projectDescription {
+}
+
+.projectStatus {
+    margin: 0 0 30px 0;
+}

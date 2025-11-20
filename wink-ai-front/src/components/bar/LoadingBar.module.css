@@ -1,0 +1,24 @@
+.main {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    height: 3px;
+    background: rgba(0, 0, 0, 0.08);
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.thumb {
+    position: absolute;
+    width: 35%;
+    height: 100%;
+    background: linear-gradient(90deg, rgba(0, 123, 255, 0.8), #007bff, rgba(0, 123, 255, 0.8));
+    border-radius: 5px;
+    animation: anim 1.5s infinite ease-in-out;
+    filter: brightness(1.1);
+}
+
+@keyframes anim {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(285%); }
+}

@@ -1,0 +1,24 @@
+.main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.text1, .text2, .text3 {
+    color: darkgray;
+    margin: 10px 0;
+    user-select: none;
+}
+
+.text1 {
+    font-size: 48px;
+    font-weight: bold;
+}
+
+.text2 {
+    font-size: 34px;
+}
+
+.text3 {
+    font-size: 30px;
+}
